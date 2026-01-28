@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#2d2d1b"/>
+  <circle cx="50" cy="50" r="45" fill="#eab308"/>
+  <circle cx="50" cy="50" r="30" fill="#fef08a" opacity="0.5"/>
+  <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="#fffbeb"/>
+</svg>
